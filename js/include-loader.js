@@ -12,6 +12,10 @@ async function loadPartials() {
     include.outerHTML = await response.text();
   }));
 
+  // Los textos se aplican cuando ya están todas las secciones en la página.
+  const { initI18n } = await import('./i18n.js');
+  await initI18n();
+
   await import('./app.js');
 }
 

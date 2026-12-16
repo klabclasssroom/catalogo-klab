@@ -6,7 +6,7 @@
 
 .full-gallery-page {
     min-height: 100vh;
-    padding: 5rem 0;
+    padding: 3.5rem 0 5rem;
     background:
         radial-gradient(circle at top left, rgba(37, 99, 235, 0.18), transparent 34rem),
         #070d1c;

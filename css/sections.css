@@ -33,6 +33,10 @@
   align-items: start;
 }
 
+.company-grid > * {
+  min-width: 0;
+}
+
 .company-copy h2 {
   font-size: 2.2rem;
   margin-bottom: 1rem;

@@ -1,14 +1,15 @@
 import { news as localNews } from '../data/news.js';
+import { t, getLocale, translateEntry } from '../i18n.js';
 
 function getNewsConfig() {
   return window.KLAB_NEWS_CONFIG || {};
 }
 
 function formatDate(dateString) {
-  if (!dateString) return 'Fecha por confirmar';
+  if (!dateString) return t('newsCard.dateTbd');
   const date = new Date(`${dateString}T00:00:00`);
   if (Number.isNaN(date.getTime())) return dateString;
-  return new Intl.DateTimeFormat('es-CR', {
+  return new Intl.DateTimeFormat(getLocale(), {
     day: 'numeric',
     month: 'long',
     year: 'numeric'
@@ -62,18 +63,49 @@ function parseCsv(text) {
   }, {}));
 }
 
+// Equivalencias para aceptar en la hoja de Google tanto las claves como los textos en español.
+const CATEGORY_ALIASES = {
+  course: ['course', 'curso'],
+  event: ['event', 'evento'],
+  news: ['news', 'noticia', '']
+};
+const STATUS_ALIASES = {
+  open: ['open', 'abierta', 'inscripción abierta', 'inscripcion abierta'],
+  inProgress: ['inprogress', 'en curso'],
+  finished: ['finished', 'finalizado'],
+  published: ['published', 'publicado', '']
+};
+
+// Devuelve la clave de remote-config (newsCard.categories / newsCard.statuses) o null si es un texto libre.
+function aliasKey(aliases, value = '') {
+  const normalized = String(value).trim().toLowerCase();
+  const match = Object.entries(aliases).find(([, words]) =>
+    words.some(word => (word === '' ? normalized === '' : normalized === word || normalized.includes(word)))
+  );
+  return match ? match[0] : null;
+}
+
 function normalizeNewsItem(item, index = 0) {
+  const id = item.id || `noticia-${index + 1}`;
+  // Los textos salen de remote-config (news.<id>); si no hay, se usan los de la fila (hoja de Google).
+  const texts = translateEntry('news', id);
+  const pick = (...keys) => keys.map(key => texts[key] || item[key]).find(Boolean) || '';
+  const categoria = item.categoria || item.category || '';
+  const estado = item.estado || item.status || '';
+
   return {
-    id: item.id || `noticia-${index + 1}`,
-    titulo: item.titulo || item.title || 'Publicación sin título',
+    id,
+    titulo: pick('titulo', 'title'),
     fecha: item.fecha || item.date || '',
-    categoria: item.categoria || item.category || 'Noticia',
-    estado: item.estado || item.status || 'Publicado',
-    resumen: item.resumen || item.summary || '',
-    descripcion: item.descripcion || item.description || '',
-    requisitos: item.requisitos || item.requirements || '',
-    duracion: item.duracion || item.duration || '',
-    modalidad: item.modalidad || item.modality || '',
+    categoriaKey: aliasKey(CATEGORY_ALIASES, categoria),
+    categoria,
+    estadoKey: aliasKey(STATUS_ALIASES, estado),
+    estado,
+    resumen: pick('resumen', 'summary'),
+    descripcion: pick('descripcion', 'description'),
+    requisitos: pick('requisitos', 'requirements'),
+    duracion: pick('duracion', 'duration'),
+    modalidad: pick('modalidad', 'modality'),
     gratuito: normalizeBoolean(item.gratuito ?? item.free),
     certificado: normalizeBoolean(item.certificado ?? item.certificate),
     link: item.link || item.url || '#contacto',
@@ -82,9 +114,6 @@ function normalizeNewsItem(item, index = 0) {
     cierre: item.cierre || item.end || ''
   };
 }
-
-const STATUS_FINISHED = 'Finalizado';
-const STATUS_IN_PROGRESS = 'En curso';
 
 // Fecha local de hoy en formato AAAA-MM-DD, comparable con las fechas de las noticias.
 function todayIso() {
@@ -97,12 +126,12 @@ function todayIso() {
 // si la inscripción estaba abierta y el curso ya empezó, pasa a "En curso".
 function withComputedStatus(item, today = todayIso()) {
   if (item.cierre && item.cierre < today) {
-    return { ...item, estado: STATUS_FINISHED, finalizado: true };
+    return { ...item, estadoKey: 'finished', finalizado: true };
   }
 
   const started = item.inicio && item.inicio <= today;
-  if (started && statusClassFor(item.estado) === 'is-open') {
-    return { ...item, estado: STATUS_IN_PROGRESS, finalizado: false };
+  if (started && item.estadoKey === 'open') {
+    return { ...item, estadoKey: 'inProgress', finalizado: false };
   }
 
   return { ...item, finalizado: false };
@@ -112,47 +141,49 @@ function sortNews(news) {
   return [...news].sort((a, b) => new Date(b.fecha || 0) - new Date(a.fecha || 0));
 }
 
-function statusClassFor(status = '') {
-  const normalized = status.toLowerCase();
-  if (normalized.includes('abierta')) return 'is-open';
-  if (normalized === STATUS_FINISHED.toLowerCase()) return 'is-closed';
-  if (normalized === STATUS_IN_PROGRESS.toLowerCase()) return 'is-soon';
-  return '';
+const STATUS_CLASSES = { open: 'is-open', finished: 'is-closed', inProgress: 'is-soon' };
+
+function statusLabel(item) {
+  return item.estadoKey ? t(`newsCard.statuses.${item.estadoKey}`) : item.estado;
+}
+
+function categoryLabel(item) {
+  return item.categoriaKey ? t(`newsCard.categories.${item.categoriaKey}`) : item.categoria;
 }
 
 function renderNewsImage(item) {
   if (!item.imagen) return '';
   return `
     <a class="news-image-link" href="${item.imagen}" target="_blank" rel="noopener">
-      <img class="news-image" src="${item.imagen}" alt="Afiche: ${item.titulo}" loading="lazy">
+      <img class="news-image" src="${item.imagen}" alt="${t('newsCard.posterAlt', { title: item.titulo })}" loading="lazy">
     </a>
   `;
 }
 
 function renderNewsCard(item) {
-  const statusClass = statusClassFor(item.estado);
+  const statusClass = STATUS_CLASSES[item.estadoKey] || '';
   const link = item.link || '#contacto';
 
   return `
     <article class="news-card reveal visible">
       ${renderNewsImage(item)}
       <div class="news-card-topline">
-        <span class="news-category">${item.categoria || 'Noticia'}</span>
-        <span class="news-status ${statusClass}">${item.estado || 'Publicado'}</span>
+        <span class="news-category">${categoryLabel(item)}</span>
+        <span class="news-status ${statusClass}">${statusLabel(item)}</span>
       </div>
       <time datetime="${item.fecha || ''}">${formatDate(item.fecha)}</time>
-      <h3>${item.titulo}</h3>
+      <h3>${item.titulo || t('newsCard.untitled')}</h3>
       <p>${item.resumen || item.descripcion || ''}</p>
       <dl class="news-meta">
-        ${item.duracion ? `<div><dt>Duración</dt><dd>${item.duracion}</dd></div>` : ''}
-        ${item.modalidad ? `<div><dt>Modalidad</dt><dd>${item.modalidad}</dd></div>` : ''}
-        ${item.requisitos ? `<div><dt>Requisito</dt><dd>${item.requisitos}</dd></div>` : ''}
+        ${item.duracion ? `<div><dt>${t('newsCard.duration')}</dt><dd>${item.duracion}</dd></div>` : ''}
+        ${item.modalidad ? `<div><dt>${t('newsCard.modality')}</dt><dd>${item.modalidad}</dd></div>` : ''}
+        ${item.requisitos ? `<div><dt>${t('newsCard.requirement')}</dt><dd>${item.requisitos}</dd></div>` : ''}
       </dl>
       <div class="news-flags">
-        ${item.gratuito ? '<span>Gratuito</span>' : ''}
-        ${item.certificado ? '<span>Certificado K-Lab</span>' : ''}
+        ${item.gratuito ? `<span>${t('newsCard.free')}</span>` : ''}
+        ${item.certificado ? `<span>${t('newsCard.certificate')}</span>` : ''}
       </div>
-      <a class="btn btn-secondary" href="${link}">Más información</a>
+      <a class="btn btn-secondary" href="${link}">${t('newsCard.moreInfo')}</a>
     </article>
   `;
 }
@@ -194,13 +225,16 @@ export async function renderLatestNews(limit = 3) {
     const news = await getNews();
     const visibleNews = news.filter(item => !item.finalizado).slice(0, limit);
     grid.innerHTML = visibleNews.map(renderNewsCard).join('');
-    if (empty) empty.hidden = visibleNews.length > 0;
+    if (empty) {
+      empty.hidden = visibleNews.length > 0;
+      empty.textContent = t('newsSection.empty');
+    }
   } catch (error) {
     console.error(error);
     grid.innerHTML = '';
     if (empty) {
       empty.hidden = false;
-      empty.textContent = 'No se pudieron cargar las noticias.';
+      empty.textContent = t('newsSection.error');
     }
   }
 }
@@ -213,13 +247,16 @@ export async function renderAllNews() {
   try {
     const news = await getNews();
     grid.innerHTML = news.map(renderNewsCard).join('');
-    if (empty) empty.hidden = news.length > 0;
+    if (empty) {
+      empty.hidden = news.length > 0;
+      empty.textContent = t('newsSection.empty');
+    }
   } catch (error) {
     console.error(error);
     grid.innerHTML = '';
     if (empty) {
       empty.hidden = false;
-      empty.textContent = 'No se pudieron cargar las noticias.';
+      empty.textContent = t('newsSection.error');
     }
   }
 }

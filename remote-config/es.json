@@ -1,0 +1,561 @@
+{
+  "pages": {
+    "home": {
+      "title": "K-lab Costa Rica | Catálogo de Cursos",
+      "description": "Catálogo oficial de K-lab con formación tecnológica, innovación y desarrollo profesional."
+    },
+    "news": {
+      "title": "Noticias y próximos cursos | K-lab Costa Rica",
+      "description": "Noticias, convocatorias y próximos cursos de K-lab Costa Rica."
+    },
+    "gallery": {
+      "title": "Galería completa | K-lab Costa Rica",
+      "description": "Fotos de actividades, cursos, talleres y experiencias de K-lab Costa Rica."
+    }
+  },
+
+  "language": {
+    "label": "Idioma"
+  },
+
+  "header": {
+    "homeAria": "K-lab Costa Rica",
+    "logoAlt": "Logo K-lab",
+    "tecAria": "Tecnológico de Costa Rica",
+    "tecAlt": "Logo Tecnológico de Costa Rica",
+    "menuOpen": "Abrir menú",
+    "navLabel": "Navegación principal",
+    "nav": {
+      "company": "Empresa",
+      "categories": "Categorías",
+      "courses": "Cursos",
+      "news": "Noticias",
+      "gallery": "Galería",
+      "location": "Ubicación",
+      "contact": "Contacto"
+    },
+    "ctaLong": "Ver catálogo",
+    "ctaShort": "Catálogo"
+  },
+
+  "pageHeader": {
+    "back": "Volver al inicio",
+    "backShort": "Inicio"
+  },
+
+  "hero": {
+    "eyebrow": "Capacitación tecnológica • Innovación • Formación profesional",
+    "title": "Transformamos talento con formación tecnológica de alto nivel",
+    "text": "Descubrí una propuesta académica ordenada, con cursos en 8 áreas de vanguardia. Desde desarrollo web hasta inteligencia artificial y electrónica.",
+    "explore": "Explorar cursos",
+    "requestInfo": "Solicitar información",
+    "cardLabel": "K-lab Costa Rica",
+    "cardTitle": "Catálogo de cursos",
+    "cardText": "Interfaz moderna con filtros inteligentes y exploración visual por categorías.",
+    "metricCourses": "Cursos",
+    "metricAreas": "Áreas",
+    "metricResponsive": "Responsive"
+  },
+
+  "company": {
+    "kicker": "Sobre K-lab",
+    "title": "Formación profesional con base tecnológica",
+    "text": "Ubicados en el <strong>ITCR Campus San Carlos</strong>, impulsamos la innovación y el desarrollo de competencias en áreas de alta demanda.",
+    "point1Title": "8 áreas de especialización",
+    "point1Text": "Desde desarrollo web hasta emprendimiento digital, con rutas claras de aprendizaje.",
+    "point2Title": "Experiencia práctica",
+    "point2Text": "Cursos diseñados para aplicar el conocimiento en proyectos reales desde el primer día.",
+    "point3Title": "Respaldo institucional",
+    "point3Text": "Presencia en el ecosistema del TEC, con laboratorios equipados y docentes expertos."
+  },
+
+  "categoriesSection": {
+    "kicker": "Áreas de formación",
+    "title": "Explorá por categoría",
+    "count": "{count} cursos",
+    "cardAria": "Ver cursos de {name}"
+  },
+
+  "catalog": {
+    "kicker": "Oferta académica",
+    "title": "Catálogo de cursos",
+    "text": "Filtrá por área y encontrá el curso ideal para vos.",
+    "filterLabel": "Filtrar por categoría",
+    "all": "Todos",
+    "summaryKicker": "Resumen",
+    "summaryTitle": "Distribución de cursos",
+    "statusDefault": "Mostrando todos los cursos",
+    "statusAll": "Mostrando los {count} cursos del catálogo",
+    "statusFiltered": "Mostrando {count} curso(s) en {name}",
+    "hours": "{count} hrs",
+    "weeks": "{count} semanas",
+    "moreInfo": "Más información"
+  },
+
+  "levels": {
+    "basico": "Básico",
+    "intermedio": "Intermedio",
+    "avanzado": "Avanzado"
+  },
+
+  "modal": {
+    "close": "Cerrar detalles del curso",
+    "duration": "Duración",
+    "durationValue": "{count} horas",
+    "extension": "Extensión",
+    "category": "Categoría",
+    "modality": "Modalidad",
+    "instructor": "Imparte",
+    "requirements": "Requisitos",
+    "needs": "Qué necesitas",
+    "topics": "¿Qué aprenderás?",
+    "free": "Curso totalmente gratuito",
+    "certificate": "Certificado oficial de K-Lab al cumplir con la asistencia y los requisitos",
+    "requestInfo": "Solicitar información"
+  },
+
+  "newsSection": {
+    "kicker": "Actualidad K-Lab",
+    "title": "Noticias y próximos cursos",
+    "text": "Consultá anuncios, convocatorias y cursos con inscripciones abiertas.",
+    "viewAll": "Ver todas",
+    "empty": "No hay noticias publicadas por el momento.",
+    "error": "No se pudieron cargar las noticias."
+  },
+
+  "newsPage": {
+    "kicker": "Actualidad K-Lab",
+    "title": "Noticias, convocatorias y próximos cursos",
+    "text": "Enterate de los cursos con inscripción abierta, las convocatorias y las actividades de K-Lab en el TEC Campus San Carlos. Todos los anuncios, incluidos los de cursos ya finalizados, están en esta página."
+  },
+
+  "newsCard": {
+    "dateTbd": "Fecha por confirmar",
+    "untitled": "Publicación sin título",
+    "duration": "Duración",
+    "modality": "Modalidad",
+    "requirement": "Requisito",
+    "free": "Gratuito",
+    "certificate": "Certificado K-Lab",
+    "moreInfo": "Más información",
+    "posterAlt": "Afiche: {title}",
+    "categories": {
+      "course": "Curso",
+      "event": "Evento",
+      "news": "Noticia"
+    },
+    "statuses": {
+      "open": "Inscripción abierta",
+      "inProgress": "En curso",
+      "finished": "Finalizado",
+      "published": "Publicado"
+    }
+  },
+
+  "gallerySection": {
+    "kicker": "Galería",
+    "title": "Conoce nuestro espacio y ambiente.",
+    "showAll": "Mostrar galería completa",
+    "photoAlt": "Foto de la galería",
+    "imageError": "No se pudo cargar esta imagen.",
+    "empty": "No hay fotos disponibles en este momento.",
+    "loading": "Cargando galería..."
+  },
+
+  "galleryPage": {
+    "kicker": "Galería",
+    "title": "Galería completa",
+    "text": "Explora las fotos de actividades, cursos, talleres y experiencias de K-lab Costa Rica.",
+    "loadMore": "Cargar más fotos",
+    "back": "← Regresar a la página principal"
+  },
+
+  "location": {
+    "kicker": "Ubicación",
+    "title": "K-lab en el ITCR Campus San Carlos",
+    "text": "Un entorno académico que potencia la innovación. Visitá nuestro espacio en el Campus Tecnológico Local San Carlos.",
+    "pill1": "ITCR Campus San Carlos",
+    "pill2": "Laboratorios equipados",
+    "pill3": "Zona tecnológica",
+    "cardTitle": "Infraestructura",
+    "cardText": "Espacios diseñados para la práctica, con equipamiento moderno y conectividad de alta velocidad.",
+    "addressLabel": "Dirección",
+    "address": "ITCR, Campus Tecnológico Local San Carlos",
+    "mapTitle": "Mapa de K-lab en el TEC Campus San Carlos",
+    "directions": "Cómo llegar"
+  },
+
+  "benefits": {
+    "kicker": "Propuesta de valor",
+    "title": "¿Por qué elegir <span class=\"nowrap\">K-lab?</span>",
+    "item1Title": "Enfoque práctico",
+    "item1Text": "Capacitación orientada a aplicación real, proyectos y habilidades útiles para el mercado.",
+    "item2Title": "Imagen profesional",
+    "item2Text": "Presencia visual sólida para comunicar calidad institucional y tecnológica.",
+    "item3Title": "Experiencia moderna",
+    "item3Text": "Diseño responsivo, limpio y preparado para una navegación intuitiva."
+  },
+
+  "contact": {
+    "kicker": "Contacto",
+    "title": "Comunicate con nosotros",
+    "text": "Estamos listos para resolver tus dudas y ayudarte a crecer.",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "instagram": "Instagram",
+    "requestBadge": "Solicitud de curso",
+    "requestTitle": "¿Te gustaría solicitar que se abra un curso?",
+    "requestText": "Complete el formulario para solicitar la apertura o inscripción a un curso. Revisaremos la solicitud y le daremos seguimiento.",
+    "requestNote": "Hacer la solicitud no garantiza la apertura del curso. La apertura está sujeta al mínimo requerido de participantes, disponibilidad de horarios, instructores y otros criterios administrativos.",
+    "requestButton": "Hacer solicitud"
+  },
+
+  "footer": {
+    "partners": "Instituciones aliadas",
+    "tecAlt": "Tecnológico de Costa Rica",
+    "micittAlt": "Ministerio de Ciencia, Innovación, Tecnología y Telecomunicaciones",
+    "nipaAlt": "NIPA",
+    "myongjiAlt": "Myongji College",
+    "copyright": "© 2026 K-lab Costa Rica. Catálogo de cursos.",
+    "backTop": "Volver arriba ↑",
+    "backHome": "Volver al inicio ↑"
+  },
+
+  "categories": {
+    "web": { "name": "Desarrollo Web", "short": "Web", "description": "Frontend, servicios web y aplicaciones modernas." },
+    "ia": { "name": "Inteligencia Artificial", "short": "IA", "description": "LLM, deep learning y aplicaciones prácticas de IA." },
+    "arduino": { "name": "Arduino y ESP32", "short": "Arduino/ESP32", "description": "Electrónica, sensores y conectividad inalámbrica." },
+    "aws": { "name": "AWS Cloud", "short": "AWS", "description": "Fundamentos y servicios en la nube de Amazon." },
+    "seguridad": { "name": "Cyberseguridad", "short": "Seguridad", "description": "Prevención, riesgos y defensa digital." },
+    "modelado": { "name": "Modelado 3D", "short": "3D", "description": "Diseño, modelado e impresión 3D." },
+    "emprendimiento": { "name": "Emprendimiento", "short": "Emprende", "description": "Negocios digitales y startups." },
+    "iot": { "name": "IoT / Raspberry Pi", "short": "IoT", "description": "Computación física y dispositivos conectados." }
+  },
+
+  "courses": {
+    "red-social": {
+      "title": "Crea tu propia red social",
+      "description": "Desarrollo práctico de una red social desde cero.",
+      "intro": "Aprende desarrollo full-stack construyendo una red social completa desde cero.",
+      "instructor": "Equipo de K-Lab",
+      "requirements": "Haber cursado \"Fundamentos de Servicios Web\" o tener conocimientos equivalentes.",
+      "includes": ["Interpretación coreano-español"]
+    },
+    "desarrollo-web-moderno": {
+      "title": "Fundamentos del desarrollo web moderno",
+      "description": "Buenas prácticas y tecnologías actuales.",
+      "intro": "Aprende las bases del desarrollo web actual con estándares modernos y buenas prácticas.",
+      "needs": "Computadora portátil personal (si no tienes, puedes usar la computadora de la escuela)."
+    },
+    "servicios-web": {
+      "title": "Fundamentos de Servicios Web",
+      "description": "Conceptos base de APIs y servicios web.",
+      "intro": "Crea tu propia mini red social desde cero en 4 semanas. No solo aprenderás la teoría: terminarás con tu propia plataforma funcionando, lista para tu portafolio.",
+      "requirements": "Conocimientos básicos de programación.",
+      "topics": [
+        { "label": "Semana 1", "text": "Frontend y HTML/CSS" },
+        { "label": "Semana 2", "text": "JavaScript básico" },
+        { "label": "Semana 3", "text": "Node.js y Express" },
+        { "label": "Semana 4", "text": "MongoDB y Bootstrap" }
+      ]
+    },
+    "servicios-web-frontend": {
+      "title": "Fundamentos de Servicios Web – Frontend",
+      "description": "Interfaces frontend conectadas a servicios.",
+      "intro": "La misma base de \"Fundamentos de Servicios Web: Crea tu mini red social\", enfocada únicamente en el frontend (el backend se ve en \"Desarrollo web con K-Lab – Backend\"). Al finalizar tendrás tu propia plataforma digital para tu portafolio.",
+      "requirements": "Conocimientos básicos de programación.",
+      "topics": [
+        { "label": "Frontend y HTML/CSS", "text": "principios web, entorno de desarrollo, fundamentos de HTML y CSS, creación de una mini interfaz tipo red social" },
+        { "label": "JavaScript básico", "text": "variables, funciones, DOM, eventos, simulación de comentarios en la plataforma" }
+      ]
+    },
+    "web-backend": {
+      "title": "Desarrollo web con K-Lab – Backend",
+      "description": "Aprende Node.js, Express, MongoDB y Bootstrap con prácticas reales.",
+      "intro": "Aprende backend con prácticas reales y termina con una plataforma digital propia para sumar a tu portafolio.",
+      "requirements": "Conocimientos básicos de programación.",
+      "topics": [
+        { "label": "Node.js y Express", "text": "módulos, rutas, login, plantillas EJS" },
+        { "label": "MongoDB", "text": "CRUD, modelo de datos" },
+        { "label": "Bootstrap", "text": "mejora visual para tu mini red social" }
+      ],
+      "includes": ["Interpretación consecutiva coreano-español durante todas las clases"]
+    },
+    "imagenes-medicas": {
+      "title": "Procesamiento de Imágenes Médicas con Deep Learning",
+      "description": "Aplicación de deep learning a imágenes médicas.",
+      "intro": "Curso intensivo que te guía paso a paso desde el procesamiento de imágenes médicas hasta modelos avanzados de segmentación y detección, con proyectos enfocados en casos reales.",
+      "requirements": "Nivel intermedio: se recomiendan conocimientos de Python, PyTorch y fundamentos de Deep Learning. Si te interesa la IA aplicada a la medicina, puedes participar aunque no puedas realizar todas las prácticas.",
+      "topics": [
+        "Manejo de formatos médicos y adquisición de datos",
+        "Clasificación de imágenes médicas",
+        "Segmentación y detección avanzada"
+      ],
+      "includes": ["Prácticas en Google Colab"]
+    },
+    "prompts-llm": {
+      "title": "Prompts y LLM (ChatGPT)",
+      "description": "Diseño de prompts efectivos y servicios de IA.",
+      "intro": "Aprende a diseñar prompts efectivos y a integrar servicios de IA generativa basados en LLM (como ChatGPT) en tus proyectos.",
+      "requirements": "Abierto a estudiantes de cualquier año en carreras de ingeniería. Se recomienda experiencia previa en Python, aunque no es obligatoria.",
+      "needs": "Computadora portátil personal."
+    },
+    "ia-para-todos": {
+      "title": "La IA para todos",
+      "description": "Introducción accesible a la inteligencia artificial.",
+      "intro": "Curso introductorio y práctico, ideal para principiantes y para quienes quieren crear su propio modelo.",
+      "topics": [
+        "Aplicaciones prácticas de IA",
+        "Programación con Python",
+        "Modelos de deep learning"
+      ],
+      "includes": ["Interpretación consecutiva coreano-español durante todas las clases"]
+    },
+    "programacion-agentica": {
+      "title": "Programación Agéntica",
+      "description": "Planificar, controlar y verificar código generado por agentes de IA.",
+      "intro": "Aprende a planificar, controlar y verificar el código generado por agentes de inteligencia artificial.",
+      "modality": "Virtual por Zoom, martes y viernes de 5:00 p.m. a 8:00 p.m. (8 sesiones).",
+      "includes": [
+        "Los estudiantes regulares (30 cupos) reciben una cuenta de ChatGPT Codex por 30 días; la asistencia es obligatoria para mantenerla activa.",
+        "También se puede participar como oyente."
+      ]
+    },
+    "ia-agricultura": {
+      "title": "Introducción a la IA para la Agricultura",
+      "description": "Herramientas de IA aplicadas al agro, sin necesidad de programar.",
+      "intro": "Conoce herramientas de inteligencia artificial aplicadas a la agricultura.",
+      "modality": "Virtual por Zoom, viernes y sábados de 5:00 p.m. a 8:00 p.m. (4 sesiones).",
+      "requirements": "No se necesita saber programar.",
+      "includes": ["Cupo limitado"]
+    },
+    "arduino-basico": {
+      "title": "Curso básico de Arduino",
+      "description": "Primeros pasos en electrónica y programación.",
+      "intro": "Aprende los fundamentos de la electrónica y la programación con Arduino de forma práctica.",
+      "needs": "Computadora portátil personal (si no tienes, puedes usar la computadora de la escuela)."
+    },
+    "esp32-wifi": {
+      "title": "ESP32 con WiFi",
+      "description": "Soluciones conectadas con ESP32.",
+      "intro": "Curso intermedio para crear soluciones conectadas usando el ESP32 y su WiFi.",
+      "requirements": "Conocimientos mínimos de Arduino.",
+      "needs": "Computadora portátil personal (si no tienes, puedes usar la computadora de la escuela)."
+    },
+    "arduino-tinkercad": {
+      "title": "Simulación Arduino en Tinkercad",
+      "description": "Simulación de circuitos y programación básica.",
+      "intro": "Ideal para empezar sin hardware: diseña y programa circuitos virtuales paso a paso.",
+      "requirements": "Ninguno, solo ganas de aprender electrónica.",
+      "needs": "Laptop y conexión a internet."
+    },
+    "sensores-actuadores": {
+      "title": "Sensores y Actuadores con Arduino",
+      "description": "Integración avanzada de sensores y actuadores.",
+      "intro": "Aprende a leer sensores, controlar motores y construir sistemas interactivos.",
+      "requirements": "Haber llevado el curso básico de Arduino.",
+      "needs": "Laptop y, opcionalmente, un kit de sensores y actuadores."
+    },
+    "aws-fundamentos": {
+      "title": "Fundamentos de AWS Cloud",
+      "description": "Conceptos esenciales de AWS.",
+      "intro": "Descubre tu futuro en la tecnología de la nube y aprende los contenidos necesarios para obtener la certificación de AWS.",
+      "instructor": "K-Lab con Bespin Global (proveedor líder de servicios gestionados en la nube en Corea del Sur)",
+      "needs": "Computadora portátil personal.",
+      "includes": ["K-Lab cubre los costos del uso individual de cuentas en la nube"]
+    },
+    "aws-nivel-1": {
+      "title": "AWS Introductorio (Nivel 1)",
+      "description": "Primer acercamiento a la nube de AWS.",
+      "intro": "Da tu primer paso en la nube con K-Lab. Ideal para quienes quieren iniciarse en el mundo de la tecnología, la nube y AWS.",
+      "needs": "Laptop personal.",
+      "includes": [
+        "Cuenta gratuita de AWS y acceso a laboratorios prácticos",
+        "AWS Esencial (Nivel 2) comienza justo después de este curso; te recomendamos inscribirte en ambos"
+      ]
+    },
+    "aws-nivel-2": {
+      "title": "AWS Esencial (Nivel 2)",
+      "description": "Profundización en servicios y arquitectura.",
+      "intro": "Lleva tu aprendizaje en la nube al siguiente nivel aplicando lo aprendido con prácticas reales y arquitectura de alta disponibilidad.",
+      "requirements": "Se recomienda haber tomado AWS Introductorio (Nivel 1); tienen prioridad quienes también tomen ese curso.",
+      "needs": "Laptop personal.",
+      "includes": ["Cuenta gratuita de AWS y acceso a laboratorios prácticos"]
+    },
+    "seguridad-informatica": {
+      "title": "Introducción a la Seguridad Informática",
+      "description": "Amenazas, conceptos y prácticas básicas.",
+      "intro": "Parte 1: aprende los fundamentos de la seguridad digital, la identificación de amenazas y buenas prácticas de protección.",
+      "requirements": "Estudiantes de tercer año o superior en carreras de ingeniería, o con conocimientos básicos de informática.",
+      "needs": "Computadora portátil personal."
+    },
+    "ciberseguridad": {
+      "title": "Introducción a la Ciberseguridad",
+      "description": "Riesgos y protección en entornos digitales.",
+      "intro": "Empieza tu camino en la ciberseguridad junto a un experto internacional.",
+      "requirements": "Solo interés en aprender sobre ciberseguridad; abierto a todos.",
+      "topics": [
+        "Fundamentos de la ciberseguridad",
+        "Principales tipos y casos de ataques cibernéticos",
+        "Métodos para detectar, defenderse y responder ante ciberataques",
+        "Estrategias prácticas y casos reales"
+      ],
+      "includes": ["Interpretación consecutiva coreano-español durante toda la clase"]
+    },
+    "impresion-3d-basico": {
+      "title": "Modelo básico para impresión 3D",
+      "description": "Diseño de piezas simples para impresión.",
+      "intro": "Diseña tus primeras piezas en 3D listas para imprimir.",
+      "requirements": "Manejo básico de computadora.",
+      "needs": "Laptop con software gratuito (te guiamos en la instalación)."
+    },
+    "modelado-3d-conceptos": {
+      "title": "Conceptos básicos del Modelado 3D",
+      "description": "Formas, herramientas y flujo de trabajo.",
+      "intro": "Aprende las bases del modelado tridimensional para dar vida a tus ideas.",
+      "needs": "Laptop personal."
+    },
+    "operacion-impresion-3d": {
+      "title": "Operación de Equipos de Impresión 3D",
+      "description": "Configuración y operación segura.",
+      "intro": "Aprende a calibrar, operar y mantener impresoras 3D de forma segura.",
+      "requirements": "Ninguno, empezamos desde cero.",
+      "needs": "Laptop. Las impresoras las pone K-Lab.",
+      "includes": ["Materiales de práctica incluidos"]
+    },
+    "modelado-impresion-completo": {
+      "title": "Modelado e impresión 3D completo",
+      "description": "Ruta integral desde diseño hasta impresión.",
+      "intro": "Una ruta integral que te lleva desde los fundamentos del diseño en 3D hasta la impresión de tus propias piezas. Ideal para quienes quieren dominar todo el proceso.",
+      "needs": "Laptop personal."
+    },
+    "modelado-3d-ia": {
+      "title": "Modelado 3D con IA (Meshy AI)",
+      "description": "Creación de objetos cotidianos en 3D usando inteligencia artificial.",
+      "intro": "Crea objetos cotidianos en 3D con ayuda de la inteligencia artificial de Meshy AI.",
+      "modality": "Virtual por Zoom, de 5:00 p.m. a 8:00 p.m. (3 sesiones).",
+      "topics": [
+        "Fundamentos de la impresión 3D",
+        "Generación de modelos 3D con Meshy AI",
+        "Preparación de archivos para impresión"
+      ],
+      "includes": ["Cupo limitado"]
+    },
+    "corte-laser": {
+      "title": "Corte y Grabado Láser Básico",
+      "description": "Introducción práctica al corte y grabado láser.",
+      "intro": "Aprende de forma práctica a utilizar la cortadora y grabadora láser.",
+      "modality": "Presencial en K-Lab, PROTEC, TEC Campus San Carlos, de 4:30 p.m. a 7:30 p.m. (2 sesiones).",
+      "instructor": "José Segales",
+      "includes": ["Cupo limitado, por orden de llegada"]
+    },
+    "emprendimiento-digital": {
+      "title": "Introducción al Emprendimiento Digital",
+      "description": "Fundamentos para negocios digitales.",
+      "intro": "Convierte tus ideas en proyectos digitales innovadores y escalables.",
+      "requirements": "Ninguno, todos pueden participar.",
+      "topics": [
+        { "label": "Semana 1", "text": "Introducción a modelos de negocio digitales y casos de éxito" },
+        { "label": "Semanas 2-3", "text": "Creación de Canvas, propuesta de valor y desarrollo de un MVP" },
+        { "label": "Semana 4", "text": "Presentación de startups y estrategias de crecimiento" }
+      ]
+    },
+    "startups": {
+      "title": "Casos prácticos en Startups",
+      "description": "Análisis de casos reales.",
+      "intro": "Curso especial \"Insight de Emprendimiento Digital: Casos prácticos en Startups\". Convierte tus ideas en negocios globales y suma experiencia real de la mano de grandes expertos.",
+      "requirements": "Solo interés en el emprendimiento digital; abierto a todos.",
+      "topics": [
+        "Casos reales de éxito y fracaso de startups en Corea y el mundo",
+        "Espíritu emprendedor y lecciones aprendidas del fracaso",
+        "Mentoría e ideas prácticas para inversión, expansión y estrategias de salida global",
+        "Tips para quienes quieren iniciar o escalar su startup"
+      ],
+      "includes": ["Interpretación coreano-español"]
+    },
+    "raspberry-pi": {
+      "title": "Operación Básica de Raspberry Pi",
+      "description": "Configuración y aplicaciones iniciales.",
+      "intro": "Aprende a configurar y sacar el máximo provecho a esta potente placa. Ideal para proyectos IoT y computación física.",
+      "requirements": "Haber completado un curso de Arduino o poseer conocimientos equivalentes."
+    },
+    "modi-master-kit": {
+      "title": "Introducción a MODI Master Kit + IA",
+      "description": "Robótica educativa, automatización e IA con programación en bloques.",
+      "intro": "Desarrolla competencias en robótica educativa, automatización e inteligencia artificial mediante programación en bloques con la plataforma MODI Planet.",
+      "modality": "Híbrida, 5 días de 3 horas (teoría y práctica), en el Aula K-Lab, PROTEC, TEC Campus San Carlos.",
+      "instructor": "Equipo docente de K-Lab Bolivia",
+      "requirements": "Estudiantes de cualquier carrera con manejo básico de computadoras y acceso a internet. No se requieren conocimientos previos de programación o electrónica.",
+      "topics": [
+        { "label": "Día 1", "text": "MODI Master Kit y electrónica básica: módulos de entrada, salida y comunicación (linterna automática, ventilador inteligente, automóvil básico)" },
+        { "label": "Día 2", "text": "Programación en bloques con MODI Planet: condiciones, bucles y eventos (semáforo inteligente, casa domótica básica)" },
+        { "label": "Día 3", "text": "Visualización de datos y automatización con sensores e IMU (detector de terremotos, detector de inundaciones)" },
+        { "label": "Día 4", "text": "Introducción a la IA: entrenamiento de modelos con imágenes, sonidos y datos (detector de incendios, clasificación de sonidos)" },
+        { "label": "Día 5", "text": "Entrenamiento de datos con sensores y proyecto final integrador" }
+      ],
+      "includes": [
+        "Se presta el MODI Master Kit durante las actividades",
+        "Metodología STEAM y aprendizaje basado en proyectos"
+      ]
+    }
+  },
+
+  "news": {
+    "robotica-tiki-mini": {
+      "titulo": "Robótica TIKI-MINI: Python, Jupyter Lab e introducción a ROS 2",
+      "resumen": "Programá y controlá un robot real: hardware y control básico, sensores, integración de LiDAR, máquinas de estados e introducción a ROS 2. Nivel básico-intermedio. Imparte Karel Walter Gómez Orellana.",
+      "duracion": "4, 5, 7, 8 y 9 de diciembre (20 horas: 15 presenciales y 5 de trabajo autónomo)",
+      "modalidad": "Presencial",
+      "requisitos": "Conocimientos básicos de Python y Linux. Traer laptop con Jupyter Lab"
+    },
+    "emprendimiento-digital": {
+      "titulo": "Emprendimiento Digital: Innova, Crea, Crece",
+      "resumen": "Aprendé a convertir tus ideas en proyectos con tecnología: emprender en la era digital, tipos de emprendimientos, modelos de negocio y cómo competir y crecer. Imparte Diana Oviedo, doctora en Business Technology Management por KAIST.",
+      "duracion": "2, 3, 9 y 10 de diciembre, 4:00 p.m. a 7:00 p.m.",
+      "modalidad": "Virtual",
+      "requisitos": "Inscribite con el código QR del afiche"
+    },
+    "corte-laser": {
+      "titulo": "Corte y Grabado Láser Básico",
+      "resumen": "Conocé la tecnología láser y explorá nuevas formas de crear, diseñar y fabricar. En las instalaciones de K-Lab, edificio PROTEC, TEC San Carlos.",
+      "duracion": "17 y 24 de noviembre, 5:00 p.m. a 8:00 p.m. (6 horas)",
+      "modalidad": "Presencial",
+      "requisitos": "Cupo limitado, por orden de registro: inscribite con el código QR del afiche"
+    },
+    "impresion-resina": {
+      "titulo": "Impresión 3D en Resina",
+      "resumen": "Explorá nuevas posibilidades de fabricación digital con impresión 3D en resina. En las instalaciones de K-Lab, edificio PROTEC, TEC San Carlos.",
+      "duracion": "16 y 23 de noviembre, 5:00 p.m. a 8:00 p.m.",
+      "modalidad": "Presencial",
+      "requisitos": "Conocimientos básicos de impresión 3D FDM o haber llevado Modelado e Impresión 3D Básico"
+    },
+    "hackathon-modi": {
+      "titulo": "Hackathon MODI Kit + IA 2026",
+      "resumen": "Dos días para aprender, crear e innovar con inteligencia artificial, programación y robótica con MODI Kit. Equipos de 3 a 4 personas, almuerzo incluido y premios para los tres primeros lugares. Abierto al público en general.",
+      "duracion": "14 y 15 de noviembre, 8:00 a.m. a 4:00 p.m.",
+      "modalidad": "Presencial",
+      "requisitos": "Cupo limitado: inscribite con el código QR del afiche"
+    },
+    "impresion-3d-intermedio": {
+      "titulo": "Modelado e Impresión 3D Intermedio",
+      "resumen": "Optimización de modelos, configuración avanzada de impresión, uso de soportes y parámetros, y corrección de errores comunes. Imparte José Segales. Organizan K-Lab, NIPA, Myongji y TEC.",
+      "duracion": "2, 3, 9 y 10 de noviembre, 5:00 p.m. a 8:00 p.m.",
+      "modalidad": "Presencial",
+      "requisitos": "Haber llevado Modelado e Impresión 3D Básico (se puede convalidar con experiencia práctica)"
+    },
+    "modi-kit": {
+      "titulo": "Introducción a MODI Kit",
+      "resumen": "Robótica, sensores y programación en bloques con MODI Master Kit. Lo imparte en forma virtual el equipo docente de K-Lab Bolivia, con estudiantes presenciales en el aula de K-Lab, TEC San Carlos.",
+      "duracion": "31 de octubre, 8:00 a.m. a 4:00 p.m. (1 día)",
+      "modalidad": "Híbrida",
+      "requisitos": "Cupo limitado: inscribite con el código QR del afiche"
+    },
+    "impresion-3d-basico": {
+      "titulo": "Modelado e Impresión 3D Básico",
+      "resumen": "Introducción al modelado 3D, preparación de archivos para impresión y conceptos básicos de impresión 3D. Imparte José Segales. Organizan K-Lab, NIPA, Myongji y TEC.",
+      "duracion": "7, 8, 14 y 15 de octubre, 4:30 p.m. a 7:30 p.m.",
+      "modalidad": "Presencial",
+      "requisitos": "Cupo limitado: inscribite con el código QR del afiche"
+    }
+  }
+}

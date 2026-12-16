@@ -1,3 +1,5 @@
+import { t, onLanguageChange } from '../i18n.js';
+
 const FULL_GALLERY_INITIAL_AMOUNT = 12;
 const FULL_GALLERY_LOAD_MORE_AMOUNT = 12;
 
@@ -14,13 +16,13 @@ function createFullGalleryItem(image) {
 
   const img = document.createElement('img');
   img.src = image.src;
-  img.alt = image.alt || 'Foto de la galería';
+  img.alt = image.alt || t('gallerySection.photoAlt');
   img.loading = 'lazy';
   img.decoding = 'async';
 
   img.onerror = () => {
     console.error('No se pudo cargar la imagen:', image.src);
-    figure.innerHTML = '<p class="gallery-empty">No se pudo cargar esta imagen.</p>';
+    figure.innerHTML = `<p class="gallery-empty">${t('gallerySection.imageError')}</p>`;
   };
 
   figure.appendChild(img);
@@ -40,7 +42,7 @@ function renderFullGallery() {
   galleryGrid.innerHTML = '';
 
   if (!fullGalleryImages.length) {
-    galleryGrid.innerHTML = '<p class="gallery-empty">No hay fotos disponibles en este momento.</p>';
+    galleryGrid.innerHTML = `<p class="gallery-empty">${t('gallerySection.empty')}</p>`;
 
     if (loadMoreButton) {
       loadMoreButton.style.display = 'none';
@@ -139,4 +141,4 @@ async function initFullGallery() {
   }
 }
 
-initFullGallery();
+initFullGallery().then(() => onLanguageChange(renderFullGallery));

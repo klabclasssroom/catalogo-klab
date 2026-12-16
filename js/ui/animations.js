@@ -1,6 +1,5 @@
-import { categories } from '../data/categories.js';
 import { dom } from '../dom.js';
-import { normalizedCourses } from '../utils/course-utils.js';
+import { getCategoryTotal, getCourseTotal } from '../utils/course-utils.js';
 
 const { metricCourses, metricAreas } = dom;
 
@@ -10,11 +9,11 @@ export const observer = new IntersectionObserver((entries) => {
     if (entry.isIntersecting) {
       entry.target.classList.add('visible');
       observer.unobserve(entry.target);
-      
+
       if (entry.target.closest('.hero') && !document.body.classList.contains('hero-counted')) {
         document.body.classList.add('hero-counted');
-        animateCount(metricCourses, normalizedCourses.length);
-        animateCount(metricAreas, categories.length);
+        animateCount(metricCourses, getCourseTotal());
+        animateCount(metricAreas, getCategoryTotal());
       }
     }
   });

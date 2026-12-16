@@ -29,35 +29,45 @@
   }
 }
 
-/* Menú desplegable hasta 1119px: con el menú completo no caben los logos de K-Lab y TEC */
-@media (max-width: 1119px) {
-  .menu {
-    display: none;
-    position: fixed;
-    top: 80px;
-    left: 0;
-    width: 100%;
-    background: rgba(10, 15, 30, 0.95);
-    backdrop-filter: blur(20px);
-    flex-direction: column;
-    padding: 2rem;
-    gap: 1.8rem;
-    border-bottom: 1px solid var(--border);
-    z-index: 99;
-  }
+/* Menú desplegable: js/ui/header-fit.js pone .is-compact en el encabezado cuando el menú
+   completo no cabe (depende del idioma, del tamaño de letra y del ancho de la pantalla). */
+.topbar.is-compact .menu {
+  display: none;
+  position: fixed;
+  top: 80px;
+  left: 0;
+  width: 100%;
+  max-height: calc(100dvh - 80px);
+  overflow-x: hidden;
+  overflow-y: auto;
+  background: rgba(10, 15, 30, 0.95);
+  backdrop-filter: blur(20px);
+  flex-direction: column;
+  padding: 2rem;
+  gap: 1.8rem;
+  border-bottom: 1px solid var(--border);
+  z-index: 99;
+}
 
-  .menu.active {
-    display: flex;
-  }
+.topbar.is-compact .menu.active {
+  display: flex;
+}
 
-  .menu-toggle {
-    display: flex;
-    order: 3;
-  }
+.topbar.is-compact .menu-toggle {
+  display: flex;
+  order: 3;
+}
 
-  .nav-cta {
-    margin-left: auto;
-  }
+.topbar.is-compact .nav-lang {
+  margin-left: auto;
+}
+
+.topbar.is-compact .nav-cta {
+  margin-left: auto;
+}
+
+.topbar.is-compact .nav-lang + .nav-cta {
+  margin-left: 0;
 }
 
 @media (max-width: 640px) {
@@ -143,20 +153,23 @@
   }
 }
 
-@media (min-width: 1120px) and (max-width: 1340px) {
-  .brand-group {
-    gap: 0.75rem;
-  }
+/* Barra ajustada: js/ui/header-fit.js la usa antes de pasar al menú desplegable */
+.topbar.is-snug .nav {
+  gap: 1rem;
+}
 
-  .brand-logo {
-    width: 125px;
-  }
+.topbar.is-snug .brand-group {
+  gap: 0.75rem;
+}
 
-  .brand-partner-logo {
-    height: 24px;
-  }
+.topbar.is-snug .brand-logo {
+  width: 125px;
+}
 
-  .menu {
-    gap: 1.1rem;
-  }
+.topbar.is-snug .brand-partner-logo {
+  height: 24px;
+}
+
+.topbar.is-snug .menu {
+  gap: 1.1rem;
 }

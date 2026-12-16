@@ -1,10 +1,16 @@
 import { categories } from '../data/categories.js';
 import { courses } from '../data/courses.js';
+import { t, translateEntry } from '../i18n.js';
 
-export const levelLabel = { basico: 'Básico', intermedio: 'Intermedio', avanzado: 'Avanzado' };
+export const levelLabel = level => t(`levels.${level}`);
 
-export const getCategoryById = id => categories.find(c => c.id === id);
+/** Categorías con sus textos en el idioma actual. */
+export const getCategories = () => categories.map(cat => ({ ...cat, ...translateEntry('categories', cat.id) }));
+
+export const getCategoryById = id => getCategories().find(c => c.id === id);
 export const getCourseCount = id => courses.filter(c => c.category === id).length;
+export const getCategoryTotal = () => categories.length;
+export const getCourseTotal = () => courses.length;
 
 export function getCourseLevel(course) {
   if (course.complexity === 'high' || course.duration >= 24) return 'avanzado';
@@ -12,7 +18,9 @@ export function getCourseLevel(course) {
   return 'intermedio';
 }
 
-export const normalizedCourses = courses.map(course => ({
+/** Cursos con sus textos en el idioma actual y su nivel calculado. */
+export const getCourses = () => courses.map(course => ({
   ...course,
+  ...translateEntry('courses', course.id),
   level: getCourseLevel(course)
 }));

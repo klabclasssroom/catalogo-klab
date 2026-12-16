@@ -1,42 +1,55 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="i18n-loading">
 
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Galería completa | K-lab Costa Rica</title>
+    <title data-i18n="pages.gallery.title">K-lab Costa Rica</title>
+    <meta name="description" content="" data-i18n-attr="content:pages.gallery.description" />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body class="full-gallery-body">
+    <header class="topbar page-topbar">
+      <div class="container nav">
+        <a href="index.html" class="brand" data-i18n-attr="aria-label:header.homeAria">
+          <img src="logos/K-lab1.png" data-i18n-attr="alt:header.logoAlt" class="brand-logo">
+        </a>
+        <div class="page-topbar-actions">
+          <a href="index.html" class="btn btn-secondary page-back" data-i18n-attr="aria-label:pageHeader.back">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+            <span class="page-back-long" data-i18n="pageHeader.back"></span><span class="page-back-short" data-i18n="pageHeader.backShort"></span>
+          </a>
+          <div data-lang-switch></div>
+        </div>
+      </div>
+    </header>
     <main class="full-gallery-page">
         <section class="gallery section">
             <div class="container">
 
                 <div class="section-header">
-                    <span class="section-label">GALERÍA</span>
-                    <h1>Galería completa</h1>
-                    <p>
-                        Explora las fotos de actividades, cursos, talleres y experiencias de K-lab Costa Rica.
-                    </p>
+                    <span class="section-label" data-i18n="galleryPage.kicker"></span>
+                    <h1 data-i18n="galleryPage.title"></h1>
+                    <p data-i18n="galleryPage.text"></p>
                 </div>
 
                     <div id="fullGalleryGrid" class="full-gallery-grid">
-                        <p class="gallery-empty">Cargando galería...</p>
+                        <p class="gallery-empty" data-i18n="gallerySection.loading"></p>
                     </div>
 
                     <div class="gallery-actions">
-                        <button id="loadMoreFullGallery" class="btn btn-secondary gallery-full-btn" type="button">
-                            Cargar más fotos
-                        </button>
+                        <button id="loadMoreFullGallery" class="btn btn-secondary gallery-full-btn" type="button"
+                            data-i18n="galleryPage.loadMore"></button>
                     </div>
 
                     <div class="gallery-actions">
-                        <a href="index.html" class="btn btn-secondary gallery-full-btn">
-                            ← Regresar a la página principal
-                        </a>
+                        <a href="index.html" class="btn btn-secondary gallery-full-btn" data-i18n="galleryPage.back"></a>
                     </div>
 
             </div>
@@ -44,7 +57,12 @@
     </main>
 
     <script src="js/config.js"></script>
-    <script src="js/ui/full-gallery.js"></script>
+    <script type="module">
+        import { initI18n } from './js/i18n.js';
+
+        await initI18n();
+        await import('./js/ui/full-gallery.js');
+    </script>
 </body>
 
 </html>

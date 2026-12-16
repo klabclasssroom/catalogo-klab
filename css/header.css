@@ -8,6 +8,12 @@
   border-bottom: 1px solid var(--border);
 }
 
+/* La barra usa más ancho que el contenido de la página para que el menú completo quepa
+   en más pantallas */
+.topbar > .container {
+  width: min(100% - 2rem, 1440px);
+}
+
 .nav {
   display: flex;
   align-items: center;
@@ -57,7 +63,14 @@
   align-items: center;
 }
 
+/* Los elementos de la barra no se encogen ni parten su texto: si no caben, el encabezado
+   pasa al menú desplegable (ver js/ui/header-fit.js). */
+.nav > * {
+  flex-shrink: 0;
+}
+
 .menu a {
+  white-space: nowrap;
   color: var(--muted);
   font-weight: 500;
   transition: color var(--transition);

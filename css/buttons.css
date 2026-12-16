@@ -31,3 +31,15 @@
 .full {
   width: 100%;
 }
+
+/* En pantallas muy angostas el texto del botón puede pasar a dos líneas antes que desbordar */
+.btn {
+  max-width: 100%;
+}
+
+@media (max-width: 400px) {
+  .btn {
+    white-space: normal;
+    text-align: center;
+  }
+}

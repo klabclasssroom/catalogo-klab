@@ -1,0 +1,8 @@
+{
+  "default": "es",
+  "languages": [
+    { "code": "es", "label": "ES", "name": "Español", "locale": "es-CR" },
+    { "code": "en", "label": "EN", "name": "English", "locale": "en-US" },
+    { "code": "ko", "label": "KO", "name": "한국어", "locale": "ko-KR" }
+  ]
+}
