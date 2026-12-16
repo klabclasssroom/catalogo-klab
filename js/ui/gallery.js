@@ -53,8 +53,6 @@ function getRandomImages(images, amount = 4) {
 async function loadGalleryFromGoogleDriveAppsScript() {
   const config = getGalleryConfig();
 
-  console.log('Configuración de galería:', config);
-
   return new Promise((resolve, reject) => {
     if (!config || !config.sourceUrl) {
       reject(new Error('No se configuró sourceUrl para la galería.'));
@@ -67,8 +65,6 @@ async function loadGalleryFromGoogleDriveAppsScript() {
     const separator = config.sourceUrl.includes('?') ? '&' : '?';
     script.src = `${config.sourceUrl}${separator}callback=${callbackName}`;
 
-    console.log('Cargando JSONP desde:', script.src);
-
     const timeoutId = setTimeout(() => {
       cleanup();
       reject(new Error('La galería tardó demasiado en responder.'));
@@ -76,8 +72,6 @@ async function loadGalleryFromGoogleDriveAppsScript() {
 
     window[callbackName] = (data) => {
       cleanup();
-
-      console.log('Datos recibidos de Drive:', data);
 
       const images = Array.isArray(data?.images) ? data.images : [];
 
